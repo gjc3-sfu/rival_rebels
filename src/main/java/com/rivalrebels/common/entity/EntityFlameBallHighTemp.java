@@ -1,6 +1,5 @@
 package com.rivalrebels.common.entity;
 
-import com.rivalrebels.RivalRebels;
 import com.rivalrebels.common.config.BlockTransformation;
 import com.rivalrebels.common.config.RRConfigx;
 import com.rivalrebels.common.init.RRBlocks;

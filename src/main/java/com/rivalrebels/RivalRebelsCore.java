@@ -10,6 +10,8 @@ import java.util.Map;
 @IFMLLoadingPlugin.SortingIndex(value = 1001)
 @IFMLLoadingPlugin.TransformerExclusions(value = {ModInfo.packagename})
 public class RivalRebelsCore implements IFMLLoadingPlugin {
+
+    // ASMTransforms suck, I want to use mixins instead
     @Override
     public String[] getASMTransformerClass() {
         return new String[] {ASMTransformer.class.getName()};

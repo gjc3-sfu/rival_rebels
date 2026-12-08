@@ -1,14 +1,9 @@
 package com.rivalrebels.common.entity;
 
-import java.io.IOException;
-
-import com.rivalrebels.client.oldstuff.Vec3;
 import com.rivalrebels.common.explosion.RivalRebelsExplosion;
 import com.rivalrebels.common.init.RRSounds;
-import com.rivalrebels.common.init.RivalRebelsDamageSource;
 
 import net.minecraft.entity.Entity;
-import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.network.datasync.DataParameter;
 import net.minecraft.network.datasync.DataSerializers;
@@ -19,8 +14,6 @@ import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.RayTraceResult;
 import net.minecraft.util.math.Vec3d;
 import net.minecraft.world.World;
-import net.minecraftforge.fml.relauncher.Side;
-import net.minecraftforge.fml.relauncher.SideOnly;
 
 public class EntityB2SpiritFrag extends Entity {
 

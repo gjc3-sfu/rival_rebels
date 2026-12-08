@@ -25,7 +25,7 @@ import net.minecraft.world.World;
 public class EntityElectricityRaytrace extends Entity {
 
     public Entity shootingEntity;
-    private int ticksInAir = 0;
+    //private int ticksInAir = 0;
     private float range = 0.0F;
     private float c;
 
