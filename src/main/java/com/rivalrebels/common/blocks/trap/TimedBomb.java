@@ -3,7 +3,6 @@ package com.rivalrebels.common.blocks.trap;
 import com.rivalrebels.common.blocks.RRBlock;
 import com.rivalrebels.common.config.RRConfigx;
 import com.rivalrebels.common.explosion.RivalRebelsExplosion;
-import com.rivalrebels.common.init.RivalRebelsDamageSource;
 import com.rivalrebels.common.init.RRSounds;
 import com.rivalrebels.common.tileentity.TileEntityTimedBomb;
 
@@ -15,13 +14,10 @@ import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.DamageSource;
-import net.minecraft.util.EnumParticleTypes;
-import net.minecraft.util.EntityDamageSource;
 import net.minecraft.util.SoundCategory;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.Explosion;
 import net.minecraft.world.World;
-import net.minecraft.world.WorldServer;
 
 import java.util.Random;
 

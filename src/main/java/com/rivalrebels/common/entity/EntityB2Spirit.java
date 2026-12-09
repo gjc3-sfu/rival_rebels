@@ -87,7 +87,6 @@ public class EntityB2Spirit extends Entity implements IEntityAdditionalSpawnData
         super(world);
         this.setSize(30.0F, 4.0F); // wide hitbox
         this.ignoreFrustumCheck = true;
-        //this.getEntityBoundingBox().(-10.0, -3.0, -10.0, 10.0, 4.0, 10.0);
         this.health = RRConfigx.b2_spirit_health;//RivalRebels.b2spirithealth;
         if (player_controlled) {
 
